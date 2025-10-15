@@ -1,0 +1,20 @@
+.footer {
+  background: linear-gradient(90deg, #111 0%, #222 100%);
+  color: #ccc;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+.footer span {
+  color: #ff4b91;
+}
+
+.footer strong {
+  color: #61dafb;
+}
+
+.footer p {
+  margin: 4px 0;
+}
